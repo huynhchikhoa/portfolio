@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Huỳnh Chí Khoa</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0d6efd,#4f9cff);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.avatar{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    margin-bottom:15px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4f9cff;
+}
+
+section{
+    padding:50px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#0d6efd;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+ul{
+    margin-left:20px;
+}
+
+.social a{
+    font-size:35px;
+    color:#1877f2;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.product{
+    margin-bottom:15px;
+}
+
+.product h3{
+    color:#0d6efd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="avatar.jpg" alt="Avatar" class="avatar">
+
+    <h1>Huỳnh Chí Khoa</h1>
+    <p>Sinh viên lớp 5243VIS02 - Cao đẳng Việt Mỹ</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#cv">CV</a>
+    <a href="#product">My Product</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            Xin chào! Tôi là <b>Huỳnh Chí Khoa</b>, sinh viên lớp
+            <b>5243VIS02</b> tại <b>Trường Cao đẳng Việt Mỹ</b>.
+            Tôi yêu thích công nghệ, thiết kế website và luôn mong muốn
+            học hỏi thêm nhiều kiến thức mới về lập trình.
+        </p>
+    </div>
+</section>
+
+<section id="cv">
+    <h2>CV</h2>
+
+    <div class="card">
+        <h3>Thông tin cá nhân</h3>
+        <br>
+        <p><b>Họ và tên:</b> Huỳnh Chí Khoa</p>
+        <p><b>Lớp:</b> 5243VIS02</p>
+        <p><b>Trường:</b> Cao đẳng Việt Mỹ</p>
+        <p><b>Email:</b> khoa524100335@caodangvietmy.edu.vn</p>
+    </div>
+
+    <div class="card">
+        <h3>Kỹ năng</h3>
+        <br>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript cơ bản</li>
+            <li>Thiết kế Website</li>
+            <li>GitHub</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Mục tiêu nghề nghiệp</h3>
+        <br>
+        <p>
+            Trở thành Web Developer chuyên nghiệp,
+            phát triển các sản phẩm web hiện đại,
+            thân thiện với người dùng.
+        </p>
+    </div>
+</section>
+
+<section id="product">
+    <h2>My Product</h2>
+
+    <div class="card product">
+        <h3>Portfolio Website</h3>
+        <p>Website giới thiệu thông tin cá nhân và kỹ năng.</p>
+    </div>
+
+    <div class="card product">
+        <h3>Landing Page</h3>
+        <p>Thiết kế giao diện quảng bá sản phẩm bằng HTML và CSS.</p>
+    </div>
+
+    <div class="card product">
+        <h3>Responsive Website</h3>
+        <p>Website tương thích trên điện thoại, máy tính bảng và máy tính.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card">
+        <p><b>Email:</b> khoa524100335@caodangvietmy.edu.vn</p>
+
+        <br>
+
+        <div class="social">
+            <a href="https://www.facebook.com/share/1NmEXDq2jm/" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+        </div>
+
+        <br>
+
+        <p>Nhấn vào biểu tượng Facebook để liên hệ với tôi.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Huỳnh Chí Khoa - Portfolio Website</p>
+</footer>
+
+</body>
+</html>
